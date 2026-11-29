@@ -1,3 +1,7 @@
 # WE-GitLab
 Lab Exercise
-Welcome to Web Engineering Lab - Student A.
+# WE-GitLab
+
+Lab Exercise
+
+Welcome to Web Engineering and GitHub Collaboration Lab.
